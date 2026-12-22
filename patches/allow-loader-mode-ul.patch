@@ -1,0 +1,13 @@
+diff --git a/main.cpp b/main.cpp
+index 42bfbab..005c391 100644
+--- a/main.cpp
++++ b/main.cpp
+@@ -1828,7 +1828,7 @@ bool download_boot(STRUCT_RKDEVICE_DESC &dev, char *szLoader)
+ }
+ bool upgrade_loader(STRUCT_RKDEVICE_DESC &dev, char *szLoader)
+ {
+-	if (!check_device_type(dev, RKUSB_MASKROM))
++	if (!check_device_type(dev, RKUSB_LOADER | RKUSB_MASKROM))
+ 		return false;
+ 	CRKImage *pImage = NULL;
+ 	CRKBoot *pBoot = NULL;
